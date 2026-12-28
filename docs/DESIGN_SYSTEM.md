@@ -1,45 +1,47 @@
 # Design system
 
-One building, seen from the roof down to the horizon. [The original poster](reference.webp) sets the look.
+**One idea:** everything Tavneet works on orbits a machine-built black hole. Ideas fall in, systems are engineered, products come out.
 
 ## Colour
 
-| Name | Hex | Used for |
-| --- | --- | --- |
-| Cobalt | `#001168` | The void. Sampled from the artwork, and the only colour allowed at an image edge |
-| Midnight | `#061343` | Deep shadow |
-| Ultramarine | `#12368A` | Screens, blueprints |
-| Vermilion | `#FF570A` | Sun, cable, icons |
-| Illuminated orange | `#FF8A24` | Lamp glow, wire solids |
-| Warm ivory | `#FFF0CE` | Lettering, the electric signal |
-| Architectural cream | `#DCC6A6` | Concrete |
-| Shadow black | `#080E20` | Ink, lettering on concrete |
+| Name | Hex | Use |
+|:--|:--|:--|
+| Singularity Black | `#030305` | Every background, and the edges where pictures join |
+| Deep Space Navy | `#080D20` | Depth |
+| Plasma Orange | `#FF681E` | Energy, active state, the tagline |
+| Solar Crimson | `#E93418` | Heat at the outer edge, SafeSphere's alert pulse |
+| Electric Blue | `#287BFF` | Computation, the approaching side of the disk |
+| Ion Cyan | `#64D8FF` | Data |
+| Titanium Silver | `#C9D1E0` | Metal, secondary type |
+| Warm White | `#F5F1E8` | Main type |
+| Metallic Gold | `#DCA85A` | Value and entrepreneurship only |
 
-Cobalt is a little deeper than the brief's `#071D66` because that is what the poster really contains.
+Blue and orange are not decoration. Light from the side of the disk that turns towards you is bluer and brighter, and the other side is redder. That split sets the palette for the page.
 
 ## Type
 
-- **Inter Tight, ExtraBold**: the name, project names and the closing line. It is the closest open licence match to the poster's Helvetica style.
-- **IBM Plex Mono, Medium**: the small line under the name and the month labels.
-- Everything meant to be read at length is native GitHub text.
+- **Archivo**, weight 900 at its narrowest width: names and headings, always in capitals.
+- **IBM Plex Mono Medium**: technical labels.
 
-Both fonts are under the SIL Open Font License, included in `assets/fonts`. Lettering in artwork is at least 40 px on the 1536 px canvas, about 9 px on a phone.
+Both are under the SIL Open Font License; the licences are in `assets/fonts`.
 
-## Canvas and seams
+## The light stream
 
-- Every floor is 1536 × 1024 and shown at full width.
-- The top and bottom edges are flat cobalt, crossed by only two things:
-  - **the spine**, a concrete pylon 112 px wide, always centred on x = 768 behind the rooms
-  - **the cable**, at the x positions listed in `SEAMS` in `scripts/scenes.py`
-- Rooms alternate left and right, and the name sits in the empty side.
+A twisted orange and blue stream runs through every picture. It leaves each one at a fixed horizontal position and enters the next at the same place. The positions are in `SEAM` at the top of the stream section in `studio/draw.js`.
 
-## The cable
+## Project objects
 
-Dark sheath 12 px, vermilion 9 px, light core 4.4 px, hot line 1.6 px, a soft halo and a contact shadow. It starts in the server bay of the hero and thins out into the sun on the last floor.
+| Project | Object | Accent |
+|:--|:--|:--|
+| Keepr | Archive Prism: glass crystal filing pages | Cyan and blue |
+| Devlore | Discovery Engine: chrome rings, lens, sweep | Orange |
+| SafeSphere | Protection Field: Earth in a segmented shield | Crimson and blue |
+| Open Office | Multi-Agent Core: processor and six agents | Violet, cyan, orange |
 
-## Motion
+They share one studio: a blue softbox on one side, an orange one on the other, a narrow warm light above.
 
-- The signature is a short ivory pulse running along the cable every few seconds.
-- Everything else is quiet: lamps breathe, stars twinkle, solids turn, the radar sweeps. Nothing flashes.
-- Loops last 4 to 14 seconds and have no visible restart. The wire solids turn exactly 72°, their own symmetry, so the last frame is the first.
-- Each image loops on its own. The floors are aligned, not synchronised.
+## Rules
+
+- No invented numbers. The only statistic on the page comes from GitHub.
+- ₹ and $ on the disk stand for an interest in business. They claim nothing.
+- Pictures carry names; facts live in the README as text, so they stay readable on phones and to screen readers.

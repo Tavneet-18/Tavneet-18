@@ -1,0 +1,55 @@
+{
+ "frontier": [
+  "AI-POWERED PRODUCTS",
+  "MULTI-AGENT SYSTEMS",
+  "INTELLIGENT AUTOMATION",
+  "SOFTWARE FUNDAMENTALS",
+  "PRODUCT DEVELOPMENT",
+  "ENTREPRENEURSHIP"
+ ],
+ "core": [
+  [
+   "INTERFACE",
+   [
+    "React · Next.js",
+    "Vite · Tailwind CSS"
+   ]
+  ],
+  [
+   "LANGUAGES",
+   [
+    "TypeScript · Python",
+    "JavaScript · SQL"
+   ]
+  ],
+  [
+   "BACKEND",
+   [
+    "Node.js · FastAPI",
+    "Supabase Functions"
+   ]
+  ],
+  [
+   "INTELLIGENCE",
+   [
+    "Groq API · Codex",
+    "OpenCode as agents"
+   ]
+  ],
+  [
+   "DATA",
+   [
+    "PostgreSQL · Supabase",
+    "SQLite · Prisma",
+    "Upstash Redis"
+   ]
+  ],
+  [
+   "DELIVERY",
+   [
+    "GitHub Actions · Vercel",
+    "Electron · Playwright"
+   ]
+  ]
+ ]
+}

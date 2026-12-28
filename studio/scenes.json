@@ -1,0 +1,195 @@
+{
+ "hero": {
+  "W": 1280,
+  "H": 448,
+  "shader": "singularity.glsl",
+  "spp": 8,
+  "cam": [
+   27,
+   0.235,
+   0.17,
+   2.05
+  ],
+  "mid": [
+   0.715,
+   0.55,
+   0.95,
+   1
+  ],
+  "frames": 112,
+  "fps": 14
+ },
+ "keepr": {
+  "W": 1280,
+  "H": 600,
+  "spp": 8,
+  "frames": 72,
+  "fps": 12,
+  "shader": "artifact.glsl",
+  "tile": 160,
+  "object": "keepr.glsl"
+ },
+ "devlore": {
+  "W": 1280,
+  "H": 600,
+  "spp": 8,
+  "frames": 72,
+  "fps": 12,
+  "shader": "artifact.glsl",
+  "tile": 160,
+  "object": "devlore.glsl"
+ },
+ "safesphere": {
+  "W": 1280,
+  "H": 600,
+  "spp": 8,
+  "frames": 72,
+  "fps": 12,
+  "shader": "artifact.glsl",
+  "tile": 160,
+  "object": "safesphere.glsl",
+  "aux": "textures/earth.webp"
+ },
+ "open-office": {
+  "W": 1280,
+  "H": 600,
+  "spp": 8,
+  "frames": 72,
+  "fps": 12,
+  "shader": "artifact.glsl",
+  "tile": 160,
+  "object": "open-office.glsl"
+ },
+ "intro": {
+  "W": 1280,
+  "spp": 1,
+  "fps": 12,
+  "shader": "plate.glsl",
+  "tile": 2048,
+  "shutter": 0,
+  "H": 540,
+  "frames": 72
+ },
+ "value": {
+  "W": 1280,
+  "spp": 1,
+  "fps": 12,
+  "shader": "plate.glsl",
+  "tile": 2048,
+  "shutter": 0,
+  "H": 560,
+  "frames": 108
+ },
+ "frontier": {
+  "W": 1280,
+  "spp": 1,
+  "fps": 12,
+  "shader": "plate.glsl",
+  "tile": 2048,
+  "shutter": 0,
+  "H": 760,
+  "frames": 72
+ },
+ "closing": {
+  "W": 1280,
+  "spp": 1,
+  "fps": 12,
+  "shader": "plate.glsl",
+  "tile": 2048,
+  "shutter": 0,
+  "H": 600,
+  "frames": 72
+ },
+ "core": {
+  "W": 1280,
+  "H": 1000,
+  "spp": 8,
+  "frames": 72,
+  "fps": 12,
+  "shader": "artifact.glsl",
+  "object": "core.glsl",
+  "tile": 160,
+  "foc": 1.28
+ },
+ "hero-mobile": {
+  "W": 900,
+  "H": 1240,
+  "shader": "singularity.glsl",
+  "spp": 6,
+  "cam": [
+   27,
+   0.3,
+   0.17,
+   1.02
+  ],
+  "mid": [
+   0.6,
+   0.255,
+   0.95,
+   1
+  ],
+  "frames": 84,
+  "fps": 12
+ },
+ "well": {
+  "W": 1280,
+  "H": 900,
+  "shader": "singularity.glsl",
+  "spp": 16,
+  "cam": [
+   27,
+   0.44,
+   0,
+   1.45
+  ],
+  "mid": [
+   0.5,
+   0.455,
+   0.8,
+   0
+  ],
+  "frames": 1,
+  "fps": 1
+ },
+ "avatar-singularity": {
+  "W": 1024,
+  "H": 1024,
+  "shader": "singularity.glsl",
+  "spp": 16,
+  "cam": [
+   27,
+   0.33,
+   0.42,
+   2.75
+  ],
+  "mid": [
+   0.5,
+   0.5,
+   1.1,
+   0
+  ],
+  "frames": 1,
+  "fps": 1
+ },
+ "avatar-core": {
+  "W": 1024,
+  "H": 1024,
+  "shader": "artifact.glsl",
+  "object": "avatar-core.glsl",
+  "spp": 16,
+  "foc": 1.45,
+  "frames": 1,
+  "fps": 1,
+  "tile": 256
+ },
+ "avatar-horizon": {
+  "W": 1024,
+  "H": 1024,
+  "shader": "plate.glsl",
+  "spp": 1,
+  "frames": 1,
+  "fps": 1,
+  "tile": 2048,
+  "bloom": 1.4
+ }
+}

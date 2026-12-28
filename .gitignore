@@ -1,2 +1,4 @@
 __pycache__/
 grid-*.png
+frames/
+node_modules/
