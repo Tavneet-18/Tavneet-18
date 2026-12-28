@@ -99,7 +99,7 @@ What if AI coding tools worked together like an office? You give a manager a goa
   <img src="assets/sections/computational-core.webp" width="100%" align="top" alt="The Computational Core: six stacked circuit layers with light travelling down through them. The same list follows as text.">
 </picture>
 
-#### Used in the projects above
+#### Used across my projects
 
 | Layer | Tools |
 |:--|:--|
